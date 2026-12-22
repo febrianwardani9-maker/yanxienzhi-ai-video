@@ -1,5 +1,4 @@
 import { useState } from "react";
-import "../../style.css";
 
 export default function App() {
   const [prompt, setPrompt] = useState("");
@@ -24,7 +23,6 @@ export default function App() {
       const apiUrl = import.meta.env.VITE_API_URL;
 
       if (!apiUrl) {
-        // Mode preview lokal/awal kalau belum menghubungkan backend/API
         await new Promise((r) => setTimeout(r, 1200));
         setResultUrl("");
         setStatus("preview");
