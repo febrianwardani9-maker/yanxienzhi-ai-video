@@ -1,4 +1,3 @@
-
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
@@ -15,7 +14,7 @@ export default defineConfig({
     }
   },
   build: {
-    outDir: "client/dist",
+    outDir: "dist",
     emptyOutDir: true
   }
 });
