@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"node --watch index.js\" \"vite --host 0.0.0.0\"",
-    "build": "vite build --outDir ../client/dist",
+    "build": "build": "vite build"
     "start": "node index.js"
   },
   "dependencies": {
