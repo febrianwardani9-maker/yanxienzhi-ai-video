@@ -1,4 +1,3 @@
-
 {
   "name": "yanxienzhi-ai-video",
   "version": "1.0.0",
@@ -6,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"node --watch index.js\" \"vite --host 0.0.0.0\"",
-    "build": "build": "vite build"
+    "build": "vite build",
     "start": "node index.js"
   },
   "dependencies": {
